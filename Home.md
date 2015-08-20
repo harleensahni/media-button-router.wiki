@@ -6,6 +6,6 @@ In android, app writers decide what priority they get when receiving media butto
 
 This app attempts to alleviate these pains by providing hands-free selection of the app you want to use to handle media buttons through text-to-speech and use of the previous, next, and play buttons for selection.
 
-NOTE: It is likely that there are some music apps that will never work well with this app. [MusicAppStatus Status of various apps][Music App Status](https://github.com/harleensahni/media-button-router/wiki/Music-App-Status)
+NOTE: It is likely that there are some music apps that will never work well with this app. [Status of Various Apps](https://github.com/harleensahni/media-button-router/wiki/Music-App-Status)
 
 Available now on the Android Market: https://market.android.com/details?id=com.harleensahni.android.mbr
